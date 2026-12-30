@@ -1,6 +1,10 @@
 # Azure DevOps CI/CD and GitOps Deployment – Voting App
 
 ## 1. Project Overview
+<img width="1317" height="637" alt="image" src="https://github.com/user-attachments/assets/2d1e27b0-d9e7-4640-842d-393b61c1c35b" />
+
+<img width="1356" height="674" alt="image" src="https://github.com/user-attachments/assets/22c6af48-be59-4160-ab81-6e7f821b6d7d" />
+
 
 This project demonstrates the implementation of a CI/CD and GitOps workflow for the Example Voting App using Microsoft Azure DevOps, Docker, Azure Container Registry (ACR), Azure Kubernetes Service (AKS), and Argo CD.
 
