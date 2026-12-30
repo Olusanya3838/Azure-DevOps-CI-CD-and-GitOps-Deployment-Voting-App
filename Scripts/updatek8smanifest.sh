@@ -18,7 +18,8 @@ if [ ! -f "$MANIFEST" ]; then
     exit 1
 fi
 
-sed -i "s|image:.*|image: ${IMAGE_REPOSITORY}:${IMAGE_TAG}|" "$MANIFEST"
+
+sed -i "s|image:.*|image: jideazurecicd.azurecr.io/${IMAGE_REPOSITORY}:${IMAGE_TAG}|" "$MANIFEST"
 
 echo "Updated image line:"
 grep "image:" "$MANIFEST"
