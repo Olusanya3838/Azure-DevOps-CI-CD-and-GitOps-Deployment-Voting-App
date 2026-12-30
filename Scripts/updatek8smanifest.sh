@@ -25,4 +25,4 @@ grep "image:" "$MANIFEST"
 
 git add "$MANIFEST"
 git commit -m "Update ${DEPLOYMENT} image to ${IMAGE_TAG}"
-git push
+git push origin HEAD:main
