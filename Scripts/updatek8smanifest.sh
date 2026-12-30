@@ -1,5 +1,14 @@
 #!/bin/bash
+
 set -e
+
+cd "$(dirname "$0")/.."
+
+echo "Current working directory:"
+pwd
+
+echo "Checking manifest directory:"
+ls -la k8s-specifications/
 echo "Current working directory:"
 pwd
 
