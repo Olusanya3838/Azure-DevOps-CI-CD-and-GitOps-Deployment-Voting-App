@@ -52,6 +52,11 @@ stages:
         repository: '$(imageRepository)'
         command: 'push'
         tags: '$(tag)'
+
+
+
+
+
 - stage: update
   displayName: update image
   jobs:
@@ -59,6 +64,9 @@ stages:
     displayName: update
     steps:
 
+
+    - checkout: self
+      persistCredentials: true
     - task: Bash@3
       displayName: 'Fix script line endings'
       inputs:
