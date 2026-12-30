@@ -15,7 +15,7 @@ spec:
         app: vote
     spec:
       containers:
-      - image: votingapp:50
+      - image: jideazurecicd.azurecr.io/votingapp:51
         name: vote
         ports:
         - containerPort: 80
