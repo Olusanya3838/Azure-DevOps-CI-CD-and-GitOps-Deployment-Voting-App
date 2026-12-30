@@ -1,5 +1,10 @@
 #!/bin/bash
 set -e
+echo "Current working directory:"
+pwd
+
+echo "Checking manifest directory:"
+ls -la k8s-specifications/
 
 IMAGE_REPOSITORY="$2"
 IMAGE_TAG="$3"
