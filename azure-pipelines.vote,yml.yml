@@ -58,9 +58,15 @@ stages:
   - job: update
     displayName: update
     steps:
+
+    - task: Bash@3
+      displayName: 'Fix script line endings'
+      inputs:
+        targetType: 'inline'
+        script: |
+          sed -i 's/\r$//' Scripts/updatek8smanifest.sh
+
     - task: ShellScript@2
       inputs:
         scriptPath: 'Scripts/updatek8smanifest.sh'
         args: 'vote $(imageRepository) $(tag)'
-
-        
